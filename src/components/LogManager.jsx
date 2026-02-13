@@ -60,7 +60,7 @@ export const logEvent = ({ eventType, questionId = null }) => {
 
   if (logs.length >= 5) {
 
-    axios.post("http://localhost:5000/logs", {
+    axios.post("https://proctoredexamapp-backend.onrender.com/logs", {
       attemptId,
       logs
     })

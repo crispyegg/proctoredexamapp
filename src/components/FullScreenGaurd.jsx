@@ -60,7 +60,7 @@ const FullScreenGaurd = () => {
 
       const attemptId = localStorage.getItem("attemptId");
       if (attemptId) {
-        axios.put(`http://localhost:5000/attempt/${attemptId}`)
+        axios.put(`https://proctoredexamapp-backend.onrender.com/attempt/${attemptId}`)
           .then(res => console.log(res.data))
           .catch(err => console.log("Terminate error:", err));
       }
