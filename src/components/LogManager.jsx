@@ -13,7 +13,7 @@ if (!attemptId) {
   localStorage.setItem("attemptId", attemptId);
 
   // Create attempt in backend
-  axios.post("http://localhost:5000/attempt", {
+  axios.post("https://proctoredexamapp-backend.onrender.com/attempt", {
     attemptId: attemptId,
     status: "IN_PROGRESS"
   })
