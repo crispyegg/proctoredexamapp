@@ -2,9 +2,9 @@
 
 import axios from "axios";
 
-// ------------------------------
-// 1️⃣ Generate or get attempt ID
-// ------------------------------
+
+//  Generate or get attempt ID
+
 
 let attemptId = localStorage.getItem("attemptId");
 
@@ -36,7 +36,7 @@ export const logEvent = ({ eventType, questionId = null }) => {
 
   const log = {
     eventType,
-    timestamp: new Date().toISOString(),
+    timestamp: new Date(),
     attemptId,
     questionId,
     metadata: {
@@ -55,8 +55,8 @@ export const logEvent = ({ eventType, questionId = null }) => {
   console.log("LOGGED EVENT:", log);
 
   
-  // 3️⃣ Batch send logs (every 5)
-  // ------------------------------
+  //  Batch send logs (every 5)
+
 
   if (logs.length >= 5) {
 

@@ -6,6 +6,7 @@ import { Route, Routes } from 'react-router-dom'
 
 import FullScreenGaurd from './components/FullScreenGaurd'
 import Terminated from './pages/Terminated'
+import DescriptionPage from './pages/DescriptionPage'
 
 
 const routing = () => {
@@ -14,7 +15,7 @@ const routing = () => {
       
               
                 <Route path='/'  element={<FullScreenGaurd/>} >
-                      
+                      <Route index element={<DescriptionPage/>}/>
                 </Route>
 
        <Route path="/terminated" element={<Terminated />} />
